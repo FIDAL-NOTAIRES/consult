@@ -6,11 +6,12 @@
   --sans:'Segoe UI',system-ui,-apple-system,Arial,sans-serif;
 }
 *{box-sizing:border-box}
-html,body,#root{margin:0;background:var(--surf);color:var(--ink);font-family:var(--sans)}
+html,body,#root{margin:0;background:var(--surf);color:var(--ink);font-family:var(--sans);overflow-x:hidden;max-width:100%}
 .wrap{max-width:1152px;margin:32px auto 0;padding:0}
 
 /* Header */
-.hd{background:var(--navy);background-image:repeating-linear-gradient(135deg,rgba(255,255,255,.022) 0 1px,transparent 1px 20px),repeating-linear-gradient(45deg,rgba(255,255,255,.016) 0 1px,transparent 1px 20px);border-radius:12px;padding:0 30px;min-height:120px;display:flex;align-items:center;gap:26px;cursor:pointer}
+.hd{background:var(--navy);background-image:repeating-linear-gradient(135deg,rgba(255,255,255,.022) 0 1px,transparent 1px 20px),repeating-linear-gradient(45deg,rgba(255,255,255,.016) 0 1px,transparent 1px 20px);border-radius:12px;padding:0 30px;min-height:120px;display:flex;align-items:center;gap:26px;cursor:pointer;flex-wrap:wrap}
+.hd>*{min-width:0}
 .lk{display:flex;align-items:baseline;white-space:nowrap}
 .lk .fd{font-family:var(--serif);font-size:26px;font-weight:400;color:#fff;letter-spacing:.5px}
 .lk .sl{font-family:var(--serif);font-size:30px;color:var(--ocre);margin:0 13px}
