@@ -33,7 +33,7 @@ export default async function handler(req, res) {
         'anthropic-version': '2023-06-01'
       },
       body: JSON.stringify({
-        model: 'claude-sonnet-4-6', // TODO confirmer le modèle retenu
+        model: process.env.ANTHROPIC_MODEL || 'claude-sonnet-5-5', // 21/12/2026 — claude-sonnet-4-6 retiré au plus tôt le 17/02/2027 ; modèle de la suite (MONETA, TRENTE, MARTEAU)
         max_tokens: 2000,
         messages: [
           {
